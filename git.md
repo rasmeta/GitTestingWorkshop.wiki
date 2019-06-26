@@ -13,6 +13,8 @@
 
 ## .gitignore
 
+A file used to configure automatic file exclusion in the repository based on regular expressions.
+
 ## Gitflow branches:
 - master - Latest stable
 - develop - Latest staging.
