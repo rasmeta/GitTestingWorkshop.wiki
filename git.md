@@ -1,15 +1,15 @@
 # Intro to git
 
 ## Basic git commands:
-* clone
-* commit
-* push
-* pull
-* fetch
-* branch
-* checkout
-* merge
-* stash
+* clone - create local repository copy from a given source
+* commit - save changes to current branch
+* push - send changes from this branch to a different repository copy
+* pull - get changes on this branch from different repository copy and apply them (merge if needed)
+* fetch - get changes on this branch from different repository copy
+* branch - branches management
+* checkout - switch to another branch
+* merge - merge two branches together
+* stash - save current changes 'for later' with some name. Very useful if you don't want to commit these yet.
 
 ## .gitignore
 
