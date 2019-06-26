@@ -10,7 +10,8 @@
 * checkout
 * merge
 * stash
-* .gitignore
+
+## .gitignore
 
 ## Gitflow branches:
 - master - Latest stable
